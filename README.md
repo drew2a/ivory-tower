@@ -85,3 +85,17 @@ More information: [Pull Request](pull_request.md)
 * Key words for use in RFCs to Indicate Requirement Levels: https://datatracker.ietf.org/doc/html/rfc2119
 * Large-Scale Scrum: https://less.works/
 * Getting Real: https://basecamp.com/gettingreal 
+
+## AI agent files
+
+Instructions for coding agents, refined in daily use and stripped of anything
+project-specific. Copy what you need into your own setup.
+
+| File | What it is | Where it goes |
+|---|---|---|
+| [claude/CLAUDE.md](claude/CLAUDE.md) | Global rules: cost of long sessions, delegation, minimal patches, writing for the reader, hunting logic bugs | `~/.claude/CLAUDE.md` |
+| [claude/agents/Explore.md](claude/agents/Explore.md) | Read-only scout on the cheapest model | `~/.claude/agents/` |
+| [claude/agents/worker.md](claude/agents/worker.md) | Implements a decided change on a mid-priced model | `~/.claude/agents/` |
+| [skills/slack-messaging](skills/slack-messaging/SKILL.md) | Drafts short Slack messages and never sends them | `~/.claude/skills/` |
+
+A file lands here only after it has proved itself in real work.
