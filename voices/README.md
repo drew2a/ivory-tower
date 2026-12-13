@@ -15,7 +15,7 @@ replies in that author's manner: reports, questions, bad news, advice.
     voices/use dovlatov-ru hemingway-en     # one per language, in a single style
 
 The script writes one Claude Code output style to `~/.claude/output-styles/` and prints the
-command that switches to it, for example `/output-style dovlatov-ru+hemingway-en`. Switch back
+command that switches to it, for example `/output-style dovlatov-ru-hemingway-en`. Switch back
 with `/output-style default`. It changes no settings by itself.
 
 ## Keep it from fading
