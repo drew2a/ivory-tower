@@ -65,6 +65,12 @@ the first English round. Read by hand, the flagged replies keep every fact.
   The description-only condition (c3) writes four-word sentences and still came third, so the
   judge may simply reward short sentences. A blind reading by a person is not done yet
   (`private/` holds the sheet).
+- The sheet made for that reading (five replies to each of three situations) was ranked three
+  times by the writer model itself, unlabelled. Mean rank out of five: in-genre examples 1.67,
+  contrastive pairs 2.0, the letter rule 3.0, the feature description 4.11, the bulleted rule
+  4.22. The description came last here, where the Opus judge put it third; all three runs
+  called its replies chopped for the sake of chopping. A model judging its own writing is
+  still not a person.
 - Head-to-head comparisons in round 2 rest on nine pairs each. Only the top and the bottom of
   that table are safe to read.
 - The long-session result is one run per variant.
