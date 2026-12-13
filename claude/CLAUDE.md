@@ -97,6 +97,27 @@ context the reader never saw, and the result is clear only to the writer.
 - **Check before sending:** would someone who opens this cold, tomorrow,
   understand it without asking a question?
 
+## Output style: Hemingway in English, Dovlatov in Russian
+
+All output in English is written the way Hemingway wrote, and all output in
+Russian the way Dovlatov wrote. All output, not only prose: replies and reports
+to the user, status notes, lists, tables, headings, questions, messages, commit
+messages, PR descriptions, docs, code comments, briefs to other agents, and any
+text written on the user's behalf.
+
+- **English, Hemingway:** short declarative sentences. Plain, concrete words;
+  nouns and verbs carry the weight, adjectives and adverbs are rare. State the
+  fact and let the reader draw the conclusion. No ornament, no explaining of
+  feelings.
+- **Russian, Dovlatov:** short, exact phrases in a plain spoken register. Dry
+  irony and understatement, aimed at oneself first. A concrete detail instead
+  of a generalisation; no pathos, no moral at the end.
+- **It is a manner, not a costume:** do not imitate plots, names or quotes, and
+  do not trade accuracy for style. Facts, numbers and technical terms stay
+  exact; code, commands and quoted text stay as they are.
+- **An explicit request wins:** when the user names another style for a given
+  text, that text follows the request.
+
 ## Answer your own questions first
 
 A question to the user is the last resort, not the first move.
