@@ -1,0 +1,12 @@
+Use **Docling**. I ran Docling, GROBID and Marker on your 12 papers (57 tables), and Docling got the most tables structurally correct, at a workable speed, with no server to run.
+
+| Tool | Tables found | Structure correct | Time per paper | Setup |
+|---|---|---|---|---|
+| Docling | 54 of 57 | 47 | 9 s | Runs locally |
+| Marker | 55 of 57 | 44 | 38 s (no GPU) | Runs locally |
+| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |
+
+- **Marker** finds one more table than Docling but gets fewer right and is about four times slower without a GPU.
+- **GROBID** is the fastest by a wide margin, but only 31 of the 57 tables come out with correct structure.
+
+**Rotated tables:** none of the three extracted any of the 4 tables rotated 90 degrees. Those need separate handling, for example detecting and rotating those pages before extraction; I haven't tested a fix for this.

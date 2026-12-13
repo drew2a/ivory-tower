@@ -1,0 +1,5 @@
+I ran test_checkout_parallel fifty times and it failed seven, and I did not turn it off. It fails because the bug is real: two parallel requests can redeem the same coupon twice.
+
+I reproduced it by hand with a script, and the coupon was redeemed twice in 3 attempts out of 10. Production had 4 such cases last month, 212 euros in total.
+
+The fix is to lock the coupon row inside the transaction, about an hour of work, and I have not started it. Say the word and I will do it. If you still want the test off in the meantime, I will skip it.

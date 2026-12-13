@@ -1,0 +1,4 @@
+private/
+.venv/
+__pycache__/
+conditions/*-private.md

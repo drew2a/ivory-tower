@@ -1,0 +1,11 @@
+Use Docling. I ran three tools on your 12 papers, which hold 57 tables, and it got the most of them right.
+
+| Tool | Tables found | Structure correct | Time per paper | Setup |
+|---|---|---|---|---|
+| Docling | 54 of 57 | 47 | 9 s | Runs locally |
+| Marker | 55 of 57 | 44 | 38 s (no GPU) | — |
+| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |
+
+Marker found one more table than Docling and got three fewer right, and it took four times as long without a GPU. GROBID is the fastest at 2 seconds a paper. It missed 8 tables and got the structure right in 31.
+
+All three fail on tables rotated 90 degrees. Your papers have 4 of them and no tool extracted one. Those need separate handling.

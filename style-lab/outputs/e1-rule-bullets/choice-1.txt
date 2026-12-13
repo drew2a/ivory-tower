@@ -1,0 +1,5 @@
+Keep it in Redis. It is already in the project for the queues, and the cache would take about 40 lines of code.
+
+The in-process cache is cheaper, about 15 lines and no new moving parts, but each of the 4 workers would hold its own copy and their rates could differ for up to 10 minutes. Two invoices issued in the same minute could then carry different amounts, and accounting cannot accept that. With Redis all workers read one rate.
+
+The cost is that Redis moves into the request path, so we need a fallback for when it is down. The fallback should not let invoices go out at differing rates, or we are back to the problem we set out to fix. The provider updates rates once an hour, so the cache can hold a rate for that long.

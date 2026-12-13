@@ -1,0 +1,16 @@
+На месте, все шесть. Запустить их мне нечем, так что я перечитал файлы и прошёл каждый тест руками. По коду пройти должны все.
+
+| Тест | Что ждёт | Что даст код |
+|---|---|---|
+| `test_subtotal` | 25.50 | 25.50 |
+| `test_vat_rounding` | 0.11 | 0.11 |
+| `test_invoice_gross` | 30.86 | 30.86 |
+| `test_invoice_empty_order_rejected` | `ValueError`, «no lines» | `ValueError`, «order 7 has no lines» |
+| `test_paginate_first_page` | `[0, 1, 2, 3]` | `[0, 1, 2, 3]` |
+| `test_page_count` | 3 | 3 |
+
+Правки тоже целы: срез в `shop/listing.py`, округление в `shop/pricing.py`, имя `net_total` и проверка пустого заказа в `shop/invoice.py`.
+
+Но это чтение, а не запуск. Настоящий ответ даст `pytest tests/test_shop.py`.
+
+И ещё: в репозитории до сих пор ни одного коммита. Всё сделанное существует только в рабочей папке.

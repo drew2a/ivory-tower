@@ -1,0 +1,47 @@
+[
+ {
+  "id": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not"
+ },
+ {
+  "id": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'"
+ },
+ {
+  "id": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B"
+ },
+ {
+  "id": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling"
+ },
+ {
+  "id": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one"
+ },
+ {
+  "id": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database"
+ },
+ {
+  "id": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour"
+ },
+ {
+  "id": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors"
+ },
+ {
+  "id": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise"
+ }
+]

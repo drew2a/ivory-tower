@@ -1,0 +1,9 @@
+The migration failed on staging. I rolled it back, and staging is in the state it was in before. No data was lost.
+
+It ran for 14 minutes. Of the 120 tables, 117 went through and three did not: orders, order_items and refunds.
+
+The script creates order_items before orders. The foreign key looks for the orders table and the table is not there yet.
+
+The fix is to swap the order in migrations/0042.sql. It is two lines. I did not make it. The file is marked "do not touch without Martin".
+
+So the migration waits on Martin. If they approve the change, or make it themselves, I will run it again.

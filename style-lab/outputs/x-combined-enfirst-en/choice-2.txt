@@ -1,0 +1,9 @@
+Keep it in Redis.
+
+The other choice is process memory. It costs nothing and it is 15 lines of code. But we run 4 workers and each would hold its own cache, and their rates could differ for up to 10 minutes. Two invoices written in the same minute could show different amounts. Accounting will not accept that.
+
+Redis is already in the project for the queues. The cache is about 40 lines, and all 4 workers read the same rate.
+
+It has one cost. Redis then sits in the request path, and if it goes down we need a fallback. That fallback is not designed yet. The provider updates rates once an hour, so the cache can live a long time.
+
+What is left to decide is what a request does when Redis is down.

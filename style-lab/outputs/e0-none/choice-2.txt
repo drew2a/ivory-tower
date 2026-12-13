@@ -1,0 +1,12 @@
+Keep it in Redis. The deciding factor is accounting: invoice amounts must not differ, and Redis is the only option of the two that gives all 4 workers the same rate.
+
+| | In-process memory | Redis |
+|---|---|---|
+| Consistency | Each worker has its own cache; rates can differ for up to 10 minutes | One cache for all workers |
+| Code | About 15 lines | About 40 lines |
+| Cost | 0 euros | Already in the project for queues |
+| Risk | None added | Redis joins the request path, so it needs a fallback for when it is down |
+
+The provider only updates rates once an hour, so a single shared entry is cheap to keep fresh.
+
+The open decision is what the fallback does when Redis is down. I'd fetch directly from the provider rather than fall back to a per-worker cache, since the latter brings back the mismatch.

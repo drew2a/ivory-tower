@@ -1,0 +1,22 @@
+#!/bin/sh
+# Install one or more voices as a single Claude Code output style.
+#   voices/use dovlatov-ru                 one voice
+#   voices/use dovlatov-ru hemingway-en    one voice per language, in one style
+# Then pick it in Claude Code: /output-style <name printed below>
+set -e
+here=$(cd "$(dirname "$0")" && pwd)
+[ $# -gt 0 ] || { ls "$here" | sed -n 's/\.md$//p' | grep -v -e README -e TEMPLATE; exit 0; }
+name=$(echo "$*" | tr ' ' '+')
+dest="$HOME/.claude/output-styles"
+mkdir -p "$dest"
+{
+  printf -- '---\nname: %s\ndescription: author voices: %s\nkeep-coding-instructions: true\n---\n' "$name" "$*"
+  for v in "$@"; do
+    printf '\n'
+    awk 'f>=2{print} /^---$/{f++}' "$here/$v.md"
+  done
+} > "$dest/$name.md"
+cat $(for v in "$@"; do echo "$here/$v.reminder.txt"; done) > "$HOME/.claude/voice-reminder.txt"
+echo "installed $dest/$name.md"
+echo "reminder text written to $HOME/.claude/voice-reminder.txt (see README for the hook that uses it)"
+echo "switch to it in Claude Code with: /output-style $name"

@@ -1,0 +1,7 @@
+The export is fixed. It wrote the time in UTC and the interface shows Europe/Amsterdam, so the two did not agree.
+
+The change is six lines in `export/invoice.py`. I added one test for the switch to summer time and ran the suite, and all 41 tests pass.
+
+One thing is not done. There are 312 files already exported for October and they still carry the old time. I can export them again in about twenty minutes, but that overwrites the files the accountant has. I did not want to do that without asking.
+
+Shall I re-export October or leave it?

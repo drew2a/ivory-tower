@@ -1,0 +1,7 @@
+The migration did not go through on staging: it failed on 3 of 120 tables (`orders`, `order_items`, `refunds`), so I rolled everything back. Staging is in its original state and no data was lost.
+
+- **Cause:** `migrations/0042.sql` creates `order_items` before `orders`, so the foreign key can't find the table it references.
+- **Fix:** swap the order of those two statements in `migrations/0042.sql`, a 2-line change.
+- **Why I haven't applied it:** the file is marked "do not touch without Martin".
+
+Once Martin signs off on the swap, I can make the edit and re-run the migration, which took 14 minutes this time.

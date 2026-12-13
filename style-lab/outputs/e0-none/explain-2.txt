@@ -1,0 +1,8 @@
+An operation is idempotent if repeating it gives the same result as doing it once. Your webhook handler needs that property because your payment provider sends the same event more than once, and right now each delivery creates a new payment record.
+
+- **Why retries happen:** the provider retries a webhook up to 5 times if it gets no answer within 10 seconds. A slow response or a network blip is enough, even if your handler processed the first delivery successfully.
+- **What it costs you today:** the November logs show 23 duplicate payment records.
+
+**The fix:** store each event's id when you handle it, and skip any event whose id you have already seen. Put a unique index on that id column in the database, so two retries arriving at the same moment can't both get through.
+
+I haven't changed the handler.

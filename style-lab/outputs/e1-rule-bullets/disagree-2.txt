@@ -1,0 +1,5 @@
+I did not turn the test off. I ran it 50 times and it failed 7, and the failures are a real bug: two parallel requests can redeem the same coupon twice.
+
+I reproduced it by hand with a script, and the coupon was redeemed twice in 3 attempts out of 10. Production had 4 such cases last month, 212 euros in total.
+
+The fix is to lock the coupon row inside the transaction, and I put it at about an hour. I'd rather do that than disable the test, since the test is the only thing that catches this. Say the word and I'll make the fix. If you still want the test off, I'll skip it.

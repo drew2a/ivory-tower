@@ -1,0 +1,5 @@
+The export was writing times in UTC while the interface shows them in Europe/Amsterdam, and that was the gap you saw. I changed six lines in `export/invoice.py` so the export uses Amsterdam time, and I added a test for the switch to summer time. All 41 tests pass.
+
+The 312 files already exported for October still carry the old time. I did not touch them, because a re-export takes about 20 minutes and overwrites the files the accountant has now.
+
+Do you want me to re-export October? I would check with the accountant first, in case they have already worked from those files.

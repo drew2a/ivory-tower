@@ -1,0 +1,3 @@
+The archive move is still running and there are no errors. Export and deduplication are done, and it is on the third of five steps now, parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I can't give you a time.
+
+There is one warning. It skipped 140 messages with attachments over 25 MB and wrote the list to `skipped.txt`.

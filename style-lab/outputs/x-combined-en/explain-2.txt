@@ -1,0 +1,7 @@
+An operation is idempotent when repeating it gives the same result as doing it once. Your webhook handler is not idempotent, and it has to be, because the payment provider sends the same event more than once.
+
+The provider waits 10 seconds for an answer. If it gets none, it sends the webhook again, up to 5 times. Your handler creates a new payment record each time, so one slow response becomes two payments in the database, or more. I read the November logs and found 23 duplicates.
+
+The fix is to store the id of each event and skip any event already handled. Put a unique index on the event id column. Then the database refuses a duplicate even when two retries arrive at the same moment.
+
+I have not changed the handler.

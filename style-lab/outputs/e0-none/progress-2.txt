@@ -1,0 +1,3 @@
+The mail archive move is on step 3 of 5, with no errors so far. Export and deduplication are done, and attachment parsing has processed about 18 thousand of roughly 60 thousand messages. The speed varies, so I don't have a time estimate.
+
+One warning: 140 messages with attachments over 25 MB were skipped. They are listed in `skipped.txt`, so they will need separate handling if you want them in the archive.

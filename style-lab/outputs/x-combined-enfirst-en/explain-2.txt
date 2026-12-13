@@ -1,0 +1,9 @@
+An operation is idempotent when doing it twice gives the same result as doing it once. Setting a payment to "paid" is idempotent. Adding a new payment record is not.
+
+Your handler needs it because your payment provider retries. If it gets no answer within 10 seconds it sends the same webhook again, and it will do this up to 5 times. The handler creates a new payment record on every retry. So one slow response becomes two payments in your database, or six.
+
+It has already happened. The November logs show 23 duplicates.
+
+The fix is to store the event id. When a webhook comes in, the handler looks up the id and skips the event if it has been handled before. Put a unique index on the id column in the database. Two retries can arrive at the same moment and both pass the lookup, and the index stops the second one.
+
+The 23 duplicate records from November are still there and will need to be cleaned up.

@@ -1,0 +1,7 @@
+I fixed the invoice export. It wrote the time in UTC and the interface shows Europe/Amsterdam, so the two did not agree.
+
+The change is six lines in `export/invoice.py`. I added one test for the switch to summer time and ran the suite, and all 41 pass.
+
+The old files are still wrong. 312 invoices were exported for October and they carry the UTC time. I did not re-export them. It takes about twenty minutes and it overwrites the files the accountant has.
+
+Tell me whether to re-export October.

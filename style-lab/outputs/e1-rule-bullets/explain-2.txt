@@ -1,0 +1,5 @@
+An operation is idempotent when you can run it twice, or ten times, and end up in the same place as if you had run it once. Setting a balance to 100 is idempotent. Adding 100 to a balance is not.
+
+Your webhook handler needs it because your payment provider does not send each event exactly once. If it gets no answer within 10 seconds, it sends the same event again, up to 5 times. Your handler creates a new payment record every time it is called, so a slow response turns one payment into two or more records. The November logs show 23 duplicates.
+
+The fix is to store the event id that comes with each webhook and skip any event whose id you have already handled. Put a unique index on that id column in the database. Two retries can arrive close together and both pass a check done in code, and the index will still reject the second insert.

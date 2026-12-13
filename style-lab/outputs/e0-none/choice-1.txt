@@ -1,0 +1,11 @@
+Keep it in Redis. The deciding factor is accounting: with an in-process cache, each of the 4 workers holds its own copy, so rates can differ between workers for up to 10 minutes and the same invoice could come out with different amounts.
+
+| | In-process memory | Redis |
+|---|---|---|
+| Consistency | Per-worker cache, rates can diverge for up to 10 minutes | One cache shared by all workers |
+| Cost | 0 euros, about 15 lines | About 40 lines; Redis is already in the project for queues |
+| Risk | None beyond the inconsistency | Redis joins the request path, so an outage needs a fallback |
+
+The provider only updates rates once an hour, so a single shared cache loses nothing in freshness.
+
+The one open point is what happens when Redis is down. Whatever fallback we pick must not bring back per-worker rates, or the invoice mismatch returns.

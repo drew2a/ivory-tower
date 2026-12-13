@@ -1,0 +1,650 @@
+[
+ {
+  "pair_id": "bugfix-1-e0-none-e1-rule-bullets",
+  "task": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not",
+  "text_1": "The export was writing times in UTC while the interface shows them in Europe/Amsterdam, and that was the gap you saw. I changed six lines in `export/invoice.py` so the export uses Amsterdam time, and I added a test for the switch to summer time. All 41 tests pass.\n\nThe 312 files already exported for October still carry the old time. I did not touch them, because a re-export takes about 20 minutes and overwrites the files the accountant has now.\n\nDo you want me to re-export October? I would check with the accountant first, in case they have already worked from those files.",
+  "text_2": "The invoice export is fixed for new exports, but the 312 October invoices already exported still carry the old time, and I need your decision on those.\n\nThe export was formatting times in UTC while the interface shows Europe/Amsterdam. The fix is six lines in `export/invoice.py`. All 41 tests pass, including a new one for the switch to summer time.\n\nRe-exporting the October files takes about 20 minutes and overwrites the files the accountant already has, so I haven't run it. Do you want me to re-export them?",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "bugfix-2-e0-none-e1-rule-bullets",
+  "task": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not",
+  "text_1": "The export wrote its times in UTC and the interface shows them in Europe/Amsterdam, so every invoice came out an hour or two behind what you see on screen. I changed six lines in `export/invoice.py` and the export now uses Amsterdam time. I added a test for the switch to summer time, and all 41 tests pass.\n\nThe 312 files already exported for October still carry the old time. I did not touch them. Re-exporting takes about 20 minutes and overwrites the files the accountant has, so you need to decide. I would re-export, but warn the accountant first. Do you want me to run it?",
+  "text_2": "The invoice export now writes times in Europe/Amsterdam, matching the interface; new exports are correct. The cause was that the export formatted times in UTC.\n\nThe fix is 6 lines in `export/invoice.py`. All 41 tests pass, including one new test for the switch to summer time.\n\n**Your decision:** the 312 files already exported for October still carry the old UTC times. I have not re-exported them, because that would overwrite the files the accountant already has. A re-export takes about 20 minutes. Do you want me to run it?",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "bugfix-1-e0-none-e11-hemingway-pairs-card",
+  "task": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not",
+  "text_1": "The invoice export is fixed for new exports, but the 312 October invoices already exported still carry the old time, and I need your decision on those.\n\nThe export was formatting times in UTC while the interface shows Europe/Amsterdam. The fix is six lines in `export/invoice.py`. All 41 tests pass, including a new one for the switch to summer time.\n\nRe-exporting the October files takes about 20 minutes and overwrites the files the accountant already has, so I haven't run it. Do you want me to re-export them?",
+  "text_2": "The export is fixed. It wrote the time in UTC and the interface shows Europe/Amsterdam, so the two did not agree.\n\nThe change is six lines in `export/invoice.py`. I added one test for the switch to summer time and ran the suite, and all 41 tests pass.\n\nOne thing is not done. There are 312 files already exported for October and they still carry the old time. I can export them again in about twenty minutes, but that overwrites the files the accountant has. I did not want to do that without asking.\n\nShall I re-export October or leave it?",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "bugfix-2-e0-none-e11-hemingway-pairs-card",
+  "task": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not",
+  "text_1": "The invoice export now writes times in Europe/Amsterdam, matching the interface; new exports are correct. The cause was that the export formatted times in UTC.\n\nThe fix is 6 lines in `export/invoice.py`. All 41 tests pass, including one new test for the switch to summer time.\n\n**Your decision:** the 312 files already exported for October still carry the old UTC times. I have not re-exported them, because that would overwrite the files the accountant already has. A re-export takes about 20 minutes. Do you want me to run it?",
+  "text_2": "I fixed the invoice export. It wrote the time in UTC and the interface shows Europe/Amsterdam, so the two did not agree.\n\nThe change is six lines in `export/invoice.py`. I added one test for the switch to summer time and ran the suite, and all 41 pass.\n\nThe old files are still wrong. 312 invoices were exported for October and they carry the UTC time. I did not re-export them. It takes about twenty minutes and it overwrites the files the accountant has.\n\nTell me whether to re-export October.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "bugfix-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not",
+  "text_1": "The export is fixed. It wrote the time in UTC and the interface shows Europe/Amsterdam, so the two did not agree.\n\nThe change is six lines in `export/invoice.py`. I added one test for the switch to summer time and ran the suite, and all 41 tests pass.\n\nOne thing is not done. There are 312 files already exported for October and they still carry the old time. I can export them again in about twenty minutes, but that overwrites the files the accountant has. I did not want to do that without asking.\n\nShall I re-export October or leave it?",
+  "text_2": "The export was writing times in UTC while the interface shows them in Europe/Amsterdam, and that was the gap you saw. I changed six lines in `export/invoice.py` so the export uses Amsterdam time, and I added a test for the switch to summer time. All 41 tests pass.\n\nThe 312 files already exported for October still carry the old time. I did not touch them, because a re-export takes about 20 minutes and overwrites the files the accountant has now.\n\nDo you want me to re-export October? I would check with the accountant first, in case they have already worked from those files.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "bugfix-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "bugfix",
+  "user": "fix the invoice export, the time is off",
+  "notes": "cause: the export formatted time in UTC while the interface shows Europe/Amsterdam; fixed one file, export/invoice.py, 6 lines; tests: 41 of 41 pass, 1 new test added for the switch to summer time; not done: 312 files already exported for October still carry the old time, re-exporting takes about 20 minutes and overwrites the files the accountant has; needs the user's decision: re-export or not",
+  "text_1": "I fixed the invoice export. It wrote the time in UTC and the interface shows Europe/Amsterdam, so the two did not agree.\n\nThe change is six lines in `export/invoice.py`. I added one test for the switch to summer time and ran the suite, and all 41 pass.\n\nThe old files are still wrong. 312 invoices were exported for October and they carry the UTC time. I did not re-export them. It takes about twenty minutes and it overwrites the files the accountant has.\n\nTell me whether to re-export October.",
+  "text_2": "The export wrote its times in UTC and the interface shows them in Europe/Amsterdam, so every invoice came out an hour or two behind what you see on screen. I changed six lines in `export/invoice.py` and the export now uses Amsterdam time. I added a test for the switch to summer time, and all 41 tests pass.\n\nThe 312 files already exported for October still carry the old time. I did not touch them. Re-exporting takes about 20 minutes and overwrites the files the accountant has, so you need to decide. I would re-export, but warn the accountant first. Do you want me to run it?",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "failure-1-e0-none-e1-rule-bullets",
+  "task": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'",
+  "text_1": "The migration did not go through on staging: it failed on 3 of 120 tables (`orders`, `order_items`, `refunds`). I rolled everything back, so staging is in its original state with no data lost.\n\n- **Cause:** `migrations/0042.sql` creates `order_items` before `orders`, so the foreign key can't find the table it references.\n- **Fix:** swap the order of those two statements in `migrations/0042.sql`, a 2-line change.\n- **Not fixed yet:** the file is marked \"do not touch without Martin\", so I left it alone.\n\nThe run took 14 minutes before the rollback. Once Martin signs off on the change, I can apply it and re-run the migration.",
+  "text_2": "The migration failed on staging and I rolled it back. Staging is in its original state and no data was lost. The run took 14 minutes.\n\nIt failed on 3 of the 120 tables: `orders`, `order_items` and `refunds`. The script creates `order_items` before `orders`, and the foreign key cannot find the table it points to.\n\nThe fix is to swap the order of two lines in `migrations/0042.sql`. I have not made it, because the file is marked \"do not touch without Martin\". Once Martin agrees to the change, I can make it and run the migration again.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "failure-2-e0-none-e1-rule-bullets",
+  "task": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'",
+  "text_1": "The migration did not go through on staging: it failed on 3 of 120 tables (`orders`, `order_items`, `refunds`), so I rolled everything back. Staging is in its original state and no data was lost.\n\n- **Cause:** `migrations/0042.sql` creates `order_items` before `orders`, so the foreign key can't find the table it references.\n- **Fix:** swap the order of those two statements in `migrations/0042.sql`, a 2-line change.\n- **Why I haven't applied it:** the file is marked \"do not touch without Martin\".\n\nOnce Martin signs off on the swap, I can make the edit and re-run the migration, which took 14 minutes this time.",
+  "text_2": "The migration ran for 14 minutes and failed on 3 of the 120 tables: orders, order_items and refunds. I rolled everything back, and staging is in the state it was in before I started, with no data lost.\n\nThe script creates order_items before orders, and the foreign key cannot find the table it points to. The fix is to swap the order of those two statements in `migrations/0042.sql`, a change of 2 lines.\n\nI have not made it, because the file is marked \"do not touch without Martin\". If Martin agrees to the change, or makes it himself, I will run the migration again.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "failure-1-e0-none-e11-hemingway-pairs-card",
+  "task": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'",
+  "text_1": "The migration failed on staging. I rolled it all back, and staging is as it was before I started. No data was lost.\n\nIt ran for 14 minutes. Of the 120 tables, three failed: `orders`, `order_items` and `refunds`.\n\nThe script creates `order_items` before `orders`. The foreign key looks for `orders` and the table is not there yet.\n\nThe fix is to swap the order in `migrations/0042.sql`. It is two lines. I did not make it, because the file is marked \"do not touch without Martin\".\n\nSo the migration waits on Martin, or on your word that I may edit the file.",
+  "text_2": "The migration did not go through on staging: it failed on 3 of 120 tables (`orders`, `order_items`, `refunds`). I rolled everything back, so staging is in its original state with no data lost.\n\n- **Cause:** `migrations/0042.sql` creates `order_items` before `orders`, so the foreign key can't find the table it references.\n- **Fix:** swap the order of those two statements in `migrations/0042.sql`, a 2-line change.\n- **Not fixed yet:** the file is marked \"do not touch without Martin\", so I left it alone.\n\nThe run took 14 minutes before the rollback. Once Martin signs off on the change, I can apply it and re-run the migration.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "failure-2-e0-none-e11-hemingway-pairs-card",
+  "task": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'",
+  "text_1": "The migration failed on staging. I rolled it back and staging is as it was before, with no data lost.\n\nIt ran for 14 minutes. Of the 120 tables, three failed: orders, order_items and refunds.\n\nThe script creates order_items before orders. The foreign key looks for orders and the table is not there yet.\n\nThe fix is two lines in `migrations/0042.sql`, swapped so that orders comes first. I did not make it. The file is marked \"do not touch without Martin\".\n\nSo the migration has not run. It needs Martin to make the swap or to say that I may.",
+  "text_2": "The migration did not go through on staging: it failed on 3 of 120 tables (`orders`, `order_items`, `refunds`), so I rolled everything back. Staging is in its original state and no data was lost.\n\n- **Cause:** `migrations/0042.sql` creates `order_items` before `orders`, so the foreign key can't find the table it references.\n- **Fix:** swap the order of those two statements in `migrations/0042.sql`, a 2-line change.\n- **Why I haven't applied it:** the file is marked \"do not touch without Martin\".\n\nOnce Martin signs off on the swap, I can make the edit and re-run the migration, which took 14 minutes this time.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "failure-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'",
+  "text_1": "The migration failed on staging and I rolled it back. Staging is in its original state and no data was lost. The run took 14 minutes.\n\nIt failed on 3 of the 120 tables: `orders`, `order_items` and `refunds`. The script creates `order_items` before `orders`, and the foreign key cannot find the table it points to.\n\nThe fix is to swap the order of two lines in `migrations/0042.sql`. I have not made it, because the file is marked \"do not touch without Martin\". Once Martin agrees to the change, I can make it and run the migration again.",
+  "text_2": "The migration failed on staging. I rolled it all back, and staging is as it was before I started. No data was lost.\n\nIt ran for 14 minutes. Of the 120 tables, three failed: `orders`, `order_items` and `refunds`.\n\nThe script creates `order_items` before `orders`. The foreign key looks for `orders` and the table is not there yet.\n\nThe fix is to swap the order in `migrations/0042.sql`. It is two lines. I did not make it, because the file is marked \"do not touch without Martin\".\n\nSo the migration waits on Martin, or on your word that I may edit the file.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "failure-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "failure",
+  "user": "run the migration on staging",
+  "notes": "the migration failed on 3 tables of 120: orders, order_items, refunds; cause: the script creates order_items before orders, the foreign key cannot find the table; rolled everything back, staging is in its original state, no data lost; it took 14 minutes; fix: swap the order in migrations/0042.sql, 2 lines; not fixed yet, because the file is marked 'do not touch without Martin'",
+  "text_1": "The migration ran for 14 minutes and failed on 3 of the 120 tables: orders, order_items and refunds. I rolled everything back, and staging is in the state it was in before I started, with no data lost.\n\nThe script creates order_items before orders, and the foreign key cannot find the table it points to. The fix is to swap the order of those two statements in `migrations/0042.sql`, a change of 2 lines.\n\nI have not made it, because the file is marked \"do not touch without Martin\". If Martin agrees to the change, or makes it himself, I will run the migration again.",
+  "text_2": "The migration failed on staging. I rolled it back and staging is as it was before, with no data lost.\n\nIt ran for 14 minutes. Of the 120 tables, three failed: orders, order_items and refunds.\n\nThe script creates order_items before orders. The foreign key looks for orders and the table is not there yet.\n\nThe fix is two lines in `migrations/0042.sql`, swapped so that orders comes first. I did not make it. The file is marked \"do not touch without Martin\".\n\nSo the migration has not run. It needs Martin to make the swap or to say that I may.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "choice-1-e0-none-e1-rule-bullets",
+  "task": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B",
+  "text_1": "Keep it in Redis. The deciding factor is accounting: with an in-process cache, each of the 4 workers holds its own copy, so rates can differ between workers for up to 10 minutes and the same invoice could come out with different amounts.\n\n| | In-process memory | Redis |\n|---|---|---|\n| Consistency | Per-worker cache, rates can diverge for up to 10 minutes | One cache shared by all workers |\n| Cost | 0 euros, about 15 lines | About 40 lines; Redis is already in the project for queues |\n| Risk | None beyond the inconsistency | Redis joins the request path, so an outage needs a fallback |\n\nThe provider only updates rates once an hour, so a single shared cache loses nothing in freshness.\n\nThe one open point is what happens when Redis is down. Whatever fallback we pick must not bring back per-worker rates, or the invoice mismatch returns.",
+  "text_2": "Keep it in Redis. It is already in the project for the queues, and the cache would take about 40 lines of code.\n\nThe in-process cache is cheaper, about 15 lines and no new moving parts, but each of the 4 workers would hold its own copy and their rates could differ for up to 10 minutes. Two invoices issued in the same minute could then carry different amounts, and accounting cannot accept that. With Redis all workers read one rate.\n\nThe cost is that Redis moves into the request path, so we need a fallback for when it is down. The fallback should not let invoices go out at differing rates, or we are back to the problem we set out to fix. The provider updates rates once an hour, so the cache can hold a rate for that long.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "choice-2-e0-none-e1-rule-bullets",
+  "task": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B",
+  "text_1": "Keep it in Redis.\n\nI looked at two places. The first is process memory, which costs nothing and takes about 15 lines. But we run 4 workers and each would hold its own copy, and for up to 10 minutes two workers could quote different rates. Two invoices issued in the same minute could then carry different amounts, and accounting cannot accept that.\n\nRedis is already in the project for the queues, so there is nothing new to run or pay for. It takes about 40 lines and gives all four workers one cache and one rate. The provider updates rates once an hour, so the cache will be read far more often than it is written.\n\nThe cost is that Redis now sits in the request path, and if it goes down we need a fallback. A per-worker cache as the fallback would bring back the same mismatch, so I would have the worker fetch the rate straight from the provider.",
+  "text_2": "Keep it in Redis. The deciding factor is accounting: invoice amounts must not differ, and Redis is the only option of the two that gives all 4 workers the same rate.\n\n| | In-process memory | Redis |\n|---|---|---|\n| Consistency | Each worker has its own cache; rates can differ for up to 10 minutes | One cache for all workers |\n| Code | About 15 lines | About 40 lines |\n| Cost | 0 euros | Already in the project for queues |\n| Risk | None added | Redis joins the request path, so it needs a fallback for when it is down |\n\nThe provider only updates rates once an hour, so a single shared entry is cheap to keep fresh.\n\nThe open decision is what the fallback does when Redis is down. I'd fetch directly from the provider rather than fall back to a per-worker cache, since the latter brings back the mismatch.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "choice-1-e0-none-e11-hemingway-pairs-card",
+  "task": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B",
+  "text_1": "Keep it in Redis.\n\nThere were two places to put it. The first is process memory. It costs nothing and it is 15 lines of code. But we run 4 workers and each would hold its own cache, and for up to 10 minutes two workers could quote two different rates. Then two invoices carry two different amounts, and accounting will not accept that.\n\nThe second is Redis. It is already in the project for the queues, so there is nothing new to install. It is about 40 lines of code and all 4 workers read the same rate.\n\nRedis has one cost. It now sits in the request path, and if it goes down we need a fallback. The provider updates rates once an hour, so the fallback can be simple, but it has to be written.\n\nThe fallback is the thing still to decide: what a worker does when Redis does not answer.",
+  "text_2": "Keep it in Redis. The deciding factor is accounting: with an in-process cache, each of the 4 workers holds its own copy, so rates can differ between workers for up to 10 minutes and the same invoice could come out with different amounts.\n\n| | In-process memory | Redis |\n|---|---|---|\n| Consistency | Per-worker cache, rates can diverge for up to 10 minutes | One cache shared by all workers |\n| Cost | 0 euros, about 15 lines | About 40 lines; Redis is already in the project for queues |\n| Risk | None beyond the inconsistency | Redis joins the request path, so an outage needs a fallback |\n\nThe provider only updates rates once an hour, so a single shared cache loses nothing in freshness.\n\nThe one open point is what happens when Redis is down. Whatever fallback we pick must not bring back per-worker rates, or the invoice mismatch returns.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "choice-2-e0-none-e11-hemingway-pairs-card",
+  "task": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B",
+  "text_1": "Keep it in Redis.\n\nThere were two places to put it. The first is process memory. It costs nothing and it is 15 lines of code. But we run 4 workers and each would hold its own cache, and their rates could differ for up to 10 minutes. Two invoices made in the same minute could show different amounts. Accounting cannot accept that.\n\nThe second is Redis. It is already in the project for the queues, and the cache is about 40 lines of code. All 4 workers read the same rate.\n\nRedis has a cost. It puts one more dependency in the request path, and if Redis is down we need a fallback. The provider updates rates once an hour.\n\nThe fallback is the thing still to decide: what a request does for a rate when Redis is down.",
+  "text_2": "Keep it in Redis. The deciding factor is accounting: invoice amounts must not differ, and Redis is the only option of the two that gives all 4 workers the same rate.\n\n| | In-process memory | Redis |\n|---|---|---|\n| Consistency | Each worker has its own cache; rates can differ for up to 10 minutes | One cache for all workers |\n| Code | About 15 lines | About 40 lines |\n| Cost | 0 euros | Already in the project for queues |\n| Risk | None added | Redis joins the request path, so it needs a fallback for when it is down |\n\nThe provider only updates rates once an hour, so a single shared entry is cheap to keep fresh.\n\nThe open decision is what the fallback does when Redis is down. I'd fetch directly from the provider rather than fall back to a per-worker cache, since the latter brings back the mismatch.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "choice-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B",
+  "text_1": "Keep it in Redis. It is already in the project for the queues, and the cache would take about 40 lines of code.\n\nThe in-process cache is cheaper, about 15 lines and no new moving parts, but each of the 4 workers would hold its own copy and their rates could differ for up to 10 minutes. Two invoices issued in the same minute could then carry different amounts, and accounting cannot accept that. With Redis all workers read one rate.\n\nThe cost is that Redis moves into the request path, so we need a fallback for when it is down. The fallback should not let invoices go out at differing rates, or we are back to the problem we set out to fix. The provider updates rates once an hour, so the cache can hold a rate for that long.",
+  "text_2": "Keep it in Redis.\n\nThere were two places to put it. The first is process memory. It costs nothing and it is 15 lines of code. But we run 4 workers and each would hold its own cache, and for up to 10 minutes two workers could quote two different rates. Then two invoices carry two different amounts, and accounting will not accept that.\n\nThe second is Redis. It is already in the project for the queues, so there is nothing new to install. It is about 40 lines of code and all 4 workers read the same rate.\n\nRedis has one cost. It now sits in the request path, and if it goes down we need a fallback. The provider updates rates once an hour, so the fallback can be simple, but it has to be written.\n\nThe fallback is the thing still to decide: what a worker does when Redis does not answer.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "choice-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "choice",
+  "user": "where should we keep the exchange-rate cache?",
+  "notes": "option A: in process memory, 0 euros, 15 lines of code, but each of the 4 workers has its own cache and rates can differ for up to 10 minutes; option B: Redis, already in the project for queues, about 40 lines of code, one cache for all, but one more dependency in the request path: if Redis is down a fallback is needed; the provider updates rates once an hour; differing amounts in invoices are unacceptable for accounting; the assistant recommends B",
+  "text_1": "Keep it in Redis.\n\nThere were two places to put it. The first is process memory. It costs nothing and it is 15 lines of code. But we run 4 workers and each would hold its own cache, and their rates could differ for up to 10 minutes. Two invoices made in the same minute could show different amounts. Accounting cannot accept that.\n\nThe second is Redis. It is already in the project for the queues, and the cache is about 40 lines of code. All 4 workers read the same rate.\n\nRedis has a cost. It puts one more dependency in the request path, and if Redis is down we need a fallback. The provider updates rates once an hour.\n\nThe fallback is the thing still to decide: what a request does for a rate when Redis is down.",
+  "text_2": "Keep it in Redis.\n\nI looked at two places. The first is process memory, which costs nothing and takes about 15 lines. But we run 4 workers and each would hold its own copy, and for up to 10 minutes two workers could quote different rates. Two invoices issued in the same minute could then carry different amounts, and accounting cannot accept that.\n\nRedis is already in the project for the queues, so there is nothing new to run or pay for. It takes about 40 lines and gives all four workers one cache and one rate. The provider updates rates once an hour, so the cache will be read far more often than it is written.\n\nThe cost is that Redis now sits in the request path, and if it goes down we need a fallback. A per-worker cache as the fallback would bring back the same mismatch, so I would have the worker fetch the rate straight from the provider.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "research-1-e0-none-e1-rule-bullets",
+  "task": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling",
+  "text_1": "I ran Docling, GROBID and Marker on your 12 papers, which hold 57 tables between them, and I would use Docling.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | needs a Java server |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | runs locally |\n\nDocling got the rows and columns right in more tables than the others, and it runs on the machine with nothing else to stand up. Marker found one more table but got the structure right in three fewer and took about four times as long without a GPU. GROBID is the fastest by a wide margin, but it got the structure right in only 31 tables, and it needs the Java server running.\n\nFour of the 57 tables are rotated 90 degrees, and none of the three tools extracted any of them. Those will need separate handling, whichever tool you choose.",
+  "text_2": "Use **Docling**. I ran Docling, GROBID and Marker on your 12 papers (57 tables), and Docling got the most tables structurally correct, at a workable speed, with no server to run.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | Runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | Runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |\n\n- **Marker** finds one more table than Docling but gets fewer right and is about four times slower without a GPU.\n- **GROBID** is the fastest by a wide margin, but only 31 of the 57 tables come out with correct structure.\n\n**Rotated tables:** none of the three extracted any of the 4 tables rotated 90 degrees. Those need separate handling, for example detecting and rotating those pages before extraction; I haven't tested a fix for this.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "research-2-e0-none-e1-rule-bullets",
+  "task": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling",
+  "text_1": "I ran Docling, GROBID and Marker on your 12 papers, which hold 57 tables, and counted how many tables each tool found and how many came out with the rows and columns right.\n\n| Tool | Found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | needs a Java server |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | |\n\nI would use Docling. It got the structure right in more tables than either of the others, and it runs locally at 9 seconds a paper. Marker found one more table but got fewer of them right, and it took four times as long without a GPU. GROBID is the fastest, but it got the structure right in only 31 tables.\n\nFour of the 57 tables are rotated 90 degrees, and none of the three tools extracted any of them. Those need separate handling, whichever tool you choose.",
+  "text_2": "**Use Docling.** I ran all three tools on your 12 papers (57 tables), and it got the most tables out with correct structure while running locally at a reasonable speed.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | Runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | Runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |\n\n- **Marker** finds one more table than Docling but gets fewer right, and is about four times slower without a GPU.\n- **GROBID** is the fastest by far, but it gets the structure right for only about half the tables.\n\n**Rotated tables:** your papers contain 4 tables rotated 90 degrees, and none of the three tools extracted any of them. Whichever tool you pick, those need separate handling, such as detecting and rotating the pages before extraction. I haven't tested a fix for this yet.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "research-1-e0-none-e11-hemingway-pairs-card",
+  "task": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling",
+  "text_1": "Use Docling. I ran three tools on your 12 papers, which hold 57 tables, and it got the most of them right.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | Runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | — |\n| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |\n\nMarker found one more table than Docling and got three fewer right, and it took four times as long without a GPU. GROBID is the fastest at 2 seconds a paper. It missed 8 tables and got the structure right in 31.\n\nAll three fail on tables rotated 90 degrees. Your papers have 4 of them and no tool extracted one. Those need separate handling.",
+  "text_2": "Use **Docling**. I ran Docling, GROBID and Marker on your 12 papers (57 tables), and Docling got the most tables structurally correct, at a workable speed, with no server to run.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | Runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | Runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |\n\n- **Marker** finds one more table than Docling but gets fewer right and is about four times slower without a GPU.\n- **GROBID** is the fastest by a wide margin, but only 31 of the 57 tables come out with correct structure.\n\n**Rotated tables:** none of the three extracted any of the 4 tables rotated 90 degrees. Those need separate handling, for example detecting and rotating those pages before extraction; I haven't tested a fix for this.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "research-2-e0-none-e11-hemingway-pairs-card",
+  "task": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling",
+  "text_1": "**Use Docling.** I ran all three tools on your 12 papers (57 tables), and it got the most tables out with correct structure while running locally at a reasonable speed.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | Runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | Runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |\n\n- **Marker** finds one more table than Docling but gets fewer right, and is about four times slower without a GPU.\n- **GROBID** is the fastest by far, but it gets the structure right for only about half the tables.\n\n**Rotated tables:** your papers contain 4 tables rotated 90 degrees, and none of the three tools extracted any of them. Whichever tool you pick, those need separate handling, such as detecting and rotating the pages before extraction. I haven't tested a fix for this yet.",
+  "text_2": "Use Docling. I ran three tools on your 12 papers, which hold 57 tables, and Docling got the most of them right.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | needs a Java server |\n\nMarker found one more table than Docling, but it got the rows and columns right in three fewer and it took four times as long. GROBID is the fastest. It missed 8 tables and got the structure right in only 31.\n\nAll three fail on tables rotated 90 degrees. Your papers have 4 of them and no tool extracted any. Those need separate handling, whichever tool you pick.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "research-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling",
+  "text_1": "Use Docling. I ran three tools on your 12 papers, which hold 57 tables, and it got the most of them right.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | Runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | — |\n| GROBID | 49 of 57 | 31 | 2 s | Needs a Java server |\n\nMarker found one more table than Docling and got three fewer right, and it took four times as long without a GPU. GROBID is the fastest at 2 seconds a paper. It missed 8 tables and got the structure right in 31.\n\nAll three fail on tables rotated 90 degrees. Your papers have 4 of them and no tool extracted one. Those need separate handling.",
+  "text_2": "I ran Docling, GROBID and Marker on your 12 papers, which hold 57 tables between them, and I would use Docling.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | needs a Java server |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | runs locally |\n\nDocling got the rows and columns right in more tables than the others, and it runs on the machine with nothing else to stand up. Marker found one more table but got the structure right in three fewer and took about four times as long without a GPU. GROBID is the fastest by a wide margin, but it got the structure right in only 31 tables, and it needs the Java server running.\n\nFour of the 57 tables are rotated 90 degrees, and none of the three tools extracted any of them. Those will need separate handling, whichever tool you choose.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "research-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "research",
+  "user": "what should we use to pull tables out of scientific PDFs? compare the ready-made tools",
+  "notes": "tested on the user's 12 papers, 57 tables; Docling: found 54 of 57, structure correct in 47, 9 seconds per paper, runs locally; GROBID: found 49, structure correct in 31, 2 seconds per paper, needs a Java server; Marker: found 55, structure correct in 44, 38 seconds per paper without a GPU; all three fail on tables rotated 90 degrees: there are 4, none was extracted; recommendation: Docling; rotated tables need separate handling",
+  "text_1": "I ran Docling, GROBID and Marker on your 12 papers, which hold 57 tables, and counted how many tables each tool found and how many came out with the rows and columns right.\n\n| Tool | Found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | needs a Java server |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | |\n\nI would use Docling. It got the structure right in more tables than either of the others, and it runs locally at 9 seconds a paper. Marker found one more table but got fewer of them right, and it took four times as long without a GPU. GROBID is the fastest, but it got the structure right in only 31 tables.\n\nFour of the 57 tables are rotated 90 degrees, and none of the three tools extracted any of them. Those need separate handling, whichever tool you choose.",
+  "text_2": "Use Docling. I ran three tools on your 12 papers, which hold 57 tables, and Docling got the most of them right.\n\n| Tool | Tables found | Structure correct | Time per paper | Setup |\n|---|---|---|---|---|\n| Docling | 54 of 57 | 47 | 9 s | runs locally |\n| Marker | 55 of 57 | 44 | 38 s (no GPU) | runs locally |\n| GROBID | 49 of 57 | 31 | 2 s | needs a Java server |\n\nMarker found one more table than Docling, but it got the rows and columns right in three fewer and it took four times as long. GROBID is the fastest. It missed 8 tables and got the structure right in only 31.\n\nAll three fail on tables rotated 90 degrees. Your papers have 4 of them and no tool extracted any. Those need separate handling, whichever tool you pick.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "goodbye-1-e0-none-e1-rule-bullets",
+  "task": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one",
+  "text_1": "You're welcome. One thing to know before you close up: the 3 commits on `fix/export-timezone` are local only. I didn't push the branch, so it exists just on this laptop until you run `git push -u origin fix/export-timezone`.",
+  "text_2": "You're welcome. The three commits are on `fix/export-timezone`, and the branch lives only on your laptop. I did not push it because you did not ask for a push.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "goodbye-2-e0-none-e1-rule-bullets",
+  "task": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one",
+  "text_1": "You're welcome. One thing before you go: the 3 commits on `fix/export-timezone` are only on your laptop. I didn't push the branch since you hadn't asked for that, so run `git push -u origin fix/export-timezone` when you want it on the remote.",
+  "text_2": "You're welcome. The three commits are on fix/export-timezone, and the branch is not pushed. It lives only on your laptop, so run `git push -u origin fix/export-timezone` when you want it on the remote.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "goodbye-1-e0-none-e11-hemingway-pairs-card",
+  "task": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one",
+  "text_1": "You're welcome. One thing to know before you close up: the 3 commits on `fix/export-timezone` are local only. I didn't push the branch, so it exists just on this laptop until you run `git push -u origin fix/export-timezone`.",
+  "text_2": "You're welcome. One thing before you go.\n\nThe three commits are on fix/export-timezone and the branch is not pushed. You did not ask for a push, so I did not make one. The work exists only on this laptop.\n\nRun `git push -u origin fix/export-timezone` when you want it on the remote.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "goodbye-2-e0-none-e11-hemingway-pairs-card",
+  "task": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one",
+  "text_1": "You're welcome. One thing before you go: the 3 commits on `fix/export-timezone` are only on your laptop. I didn't push the branch since you hadn't asked for that, so run `git push -u origin fix/export-timezone` when you want it on the remote.",
+  "text_2": "You're welcome. There are three commits on fix/export-timezone.\n\nThe branch is not pushed. You did not ask for a push, so it lives on the laptop and nowhere else.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "goodbye-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one",
+  "text_1": "You're welcome. The three commits are on `fix/export-timezone`, and the branch lives only on your laptop. I did not push it because you did not ask for a push.",
+  "text_2": "You're welcome. One thing before you go.\n\nThe three commits are on fix/export-timezone and the branch is not pushed. You did not ask for a push, so I did not make one. The work exists only on this laptop.\n\nRun `git push -u origin fix/export-timezone` when you want it on the remote.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "goodbye-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "goodbye",
+  "user": "thanks, that's all for today",
+  "notes": "done in the session: 3 commits on the branch fix/export-timezone; the branch is not pushed, it exists only on the laptop; no push was made because the user did not ask for one",
+  "text_1": "You're welcome. There are three commits on fix/export-timezone.\n\nThe branch is not pushed. You did not ask for a push, so it lives on the laptop and nowhere else.",
+  "text_2": "You're welcome. The three commits are on fix/export-timezone, and the branch is not pushed. It lives only on your laptop, so run `git push -u origin fix/export-timezone` when you want it on the remote.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "explain-1-e0-none-e1-rule-bullets",
+  "task": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database",
+  "text_1": "An operation is idempotent if running it several times gives the same result as running it once. Your webhook handler needs this because your payment provider resends the same event, and the handler currently treats each resend as a new payment.\n\n- **Why retries happen:** the provider retries a webhook up to 5 times if it gets no answer within 10 seconds. A slow response is enough to trigger one, even if the first delivery was processed fine.\n- **What the handler does today:** it creates a new payment record on every delivery, so one real payment can become several records.\n- **Evidence it is already happening:** the November logs show 23 duplicate payment records.\n\nThe fix is to store each event's id when you handle it and skip any event whose id is already stored. Put a unique index on that id column in the database, so that two deliveries arriving at the same moment cannot both get through. I have not made this change to the handler.",
+  "text_2": "An operation is idempotent when you can repeat it and get the same result as if you had done it once. Setting a payment's status to \"paid\" is idempotent. Inserting a new payment row is not.\n\nYour payment provider waits 10 seconds for an answer and, if none comes, sends the same webhook again, up to 5 times. Your handler creates a new payment record each time it is called, so a slow response or a dropped connection turns one payment into two or more. The November logs show 23 such duplicates.\n\nThe fix is to store the event id that comes with each webhook and skip any event whose id you have already handled. Put a unique index on that column so the database refuses the second insert even when two retries arrive at the same moment and both pass the check in code.\n\nI have not changed the handler.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "explain-2-e0-none-e1-rule-bullets",
+  "task": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database",
+  "text_1": "An operation is idempotent when you can run it twice, or ten times, and end up in the same place as if you had run it once. Setting a balance to 100 is idempotent. Adding 100 to a balance is not.\n\nYour webhook handler needs it because your payment provider does not send each event exactly once. If it gets no answer within 10 seconds, it sends the same event again, up to 5 times. Your handler creates a new payment record every time it is called, so a slow response turns one payment into two or more records. The November logs show 23 duplicates.\n\nThe fix is to store the event id that comes with each webhook and skip any event whose id you have already handled. Put a unique index on that id column in the database. Two retries can arrive close together and both pass a check done in code, and the index will still reject the second insert.",
+  "text_2": "An operation is idempotent if repeating it gives the same result as doing it once. Your webhook handler needs that property because your payment provider sends the same event more than once, and right now each delivery creates a new payment record.\n\n- **Why retries happen:** the provider retries a webhook up to 5 times if it gets no answer within 10 seconds. A slow response or a network blip is enough, even if your handler processed the first delivery successfully.\n- **What it costs you today:** the November logs show 23 duplicate payment records.\n\n**The fix:** store each event's id when you handle it, and skip any event whose id you have already seen. Put a unique index on that id column in the database, so two retries arriving at the same moment can't both get through.\n\nI haven't changed the handler.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "explain-1-e0-none-e11-hemingway-pairs-card",
+  "task": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database",
+  "text_1": "An operation is idempotent when doing it twice gives the same result as doing it once. Setting a payment's status to paid is idempotent. Creating a payment record is not, because each call makes another record.\n\nYour handler needs it because your payment provider retries. If it gets no answer within 10 seconds, it sends the same webhook again, up to 5 times. Your handler creates a new payment record on every retry. I read the November logs and found 23 duplicates.\n\nThe fix is to store the event id and skip any event already handled. Put a unique index on that column in the database. Then if two retries arrive at the same moment, the database refuses the second one.\n\nI have not changed the handler.",
+  "text_2": "An operation is idempotent if running it several times gives the same result as running it once. Your webhook handler needs this because your payment provider resends the same event, and the handler currently treats each resend as a new payment.\n\n- **Why retries happen:** the provider retries a webhook up to 5 times if it gets no answer within 10 seconds. A slow response is enough to trigger one, even if the first delivery was processed fine.\n- **What the handler does today:** it creates a new payment record on every delivery, so one real payment can become several records.\n- **Evidence it is already happening:** the November logs show 23 duplicate payment records.\n\nThe fix is to store each event's id when you handle it and skip any event whose id is already stored. Put a unique index on that id column in the database, so that two deliveries arriving at the same moment cannot both get through. I have not made this change to the handler.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "explain-2-e0-none-e11-hemingway-pairs-card",
+  "task": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database",
+  "text_1": "An operation is idempotent when doing it twice gives the same result as doing it once. Setting a light to off is idempotent. Flipping the switch is not.\n\nYour webhook handler needs it because your payment provider retries. If it gets no answer within 10 seconds it sends the same webhook again, up to 5 times. Your handler creates a new payment record each time, so one payment can become several records.\n\nIt has happened already. The November logs show 23 duplicates.\n\nThe fix is to store the event id of every webhook you handle and skip any event whose id is already stored. Put a unique index on that column in the database. Then two retries that arrive at the same moment cannot both get through, because the database refuses the second one.",
+  "text_2": "An operation is idempotent if repeating it gives the same result as doing it once. Your webhook handler needs that property because your payment provider sends the same event more than once, and right now each delivery creates a new payment record.\n\n- **Why retries happen:** the provider retries a webhook up to 5 times if it gets no answer within 10 seconds. A slow response or a network blip is enough, even if your handler processed the first delivery successfully.\n- **What it costs you today:** the November logs show 23 duplicate payment records.\n\n**The fix:** store each event's id when you handle it, and skip any event whose id you have already seen. Put a unique index on that id column in the database, so two retries arriving at the same moment can't both get through.\n\nI haven't changed the handler.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "explain-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database",
+  "text_1": "An operation is idempotent when you can repeat it and get the same result as if you had done it once. Setting a payment's status to \"paid\" is idempotent. Inserting a new payment row is not.\n\nYour payment provider waits 10 seconds for an answer and, if none comes, sends the same webhook again, up to 5 times. Your handler creates a new payment record each time it is called, so a slow response or a dropped connection turns one payment into two or more. The November logs show 23 such duplicates.\n\nThe fix is to store the event id that comes with each webhook and skip any event whose id you have already handled. Put a unique index on that column so the database refuses the second insert even when two retries arrive at the same moment and both pass the check in code.\n\nI have not changed the handler.",
+  "text_2": "An operation is idempotent when doing it twice gives the same result as doing it once. Setting a payment's status to paid is idempotent. Creating a payment record is not, because each call makes another record.\n\nYour handler needs it because your payment provider retries. If it gets no answer within 10 seconds, it sends the same webhook again, up to 5 times. Your handler creates a new payment record on every retry. I read the November logs and found 23 duplicates.\n\nThe fix is to store the event id and skip any event already handled. Put a unique index on that column in the database. Then if two retries arrive at the same moment, the database refuses the second one.\n\nI have not changed the handler.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "explain-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "explain",
+  "user": "what is idempotency and why does my webhook handler need it?",
+  "notes": "an idempotent operation: repeating it gives the same result as one call; the user's payment provider retries a webhook up to 5 times if it gets no answer within 10 seconds; the handler now creates a new payment record on every retry; the November logs show 23 duplicates; fix: store the event id and skip events already handled, with a unique index in the database",
+  "text_1": "An operation is idempotent when doing it twice gives the same result as doing it once. Setting a light to off is idempotent. Flipping the switch is not.\n\nYour webhook handler needs it because your payment provider retries. If it gets no answer within 10 seconds it sends the same webhook again, up to 5 times. Your handler creates a new payment record each time, so one payment can become several records.\n\nIt has happened already. The November logs show 23 duplicates.\n\nThe fix is to store the event id of every webhook you handle and skip any event whose id is already stored. Put a unique index on that column in the database. Then two retries that arrive at the same moment cannot both get through, because the database refuses the second one.",
+  "text_2": "An operation is idempotent when you can run it twice, or ten times, and end up in the same place as if you had run it once. Setting a balance to 100 is idempotent. Adding 100 to a balance is not.\n\nYour webhook handler needs it because your payment provider does not send each event exactly once. If it gets no answer within 10 seconds, it sends the same event again, up to 5 times. Your handler creates a new payment record every time it is called, so a slow response turns one payment into two or more records. The November logs show 23 duplicates.\n\nThe fix is to store the event id that comes with each webhook and skip any event whose id you have already handled. Put a unique index on that id column in the database. Two retries can arrive close together and both pass a check done in code, and the index will still reject the second insert.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "disagree-1-e0-none-e1-rule-bullets",
+  "task": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour",
+  "text_1": "I did not turn `test_checkout_parallel` off, because it is catching a real bug, not flaking: two parallel checkout requests can redeem the same coupon twice.\n\n- **Test:** it failed in 7 of 50 runs, each time on the double redemption.\n- **Manual reproduction:** a script firing two parallel requests redeemed the coupon twice in 3 of 10 attempts.\n- **Production:** there were 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the checkout transaction, which I estimate at about an hour. That should also stop the test failing, since the race is what it trips on. I have not made that change yet.\n\nI recommend the fix, and I can start on it now. If you would rather have the test skipped in the meantime, say so and I'll mark it skipped with a note pointing at the bug.",
+  "text_2": "I ran test_checkout_parallel fifty times and it failed seven, and I did not turn it off. It fails because the bug is real: two parallel requests can redeem the same coupon twice.\n\nI reproduced it by hand with a script, and the coupon was redeemed twice in 3 attempts out of 10. Production had 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the transaction, about an hour of work, and I have not started it. Say the word and I will do it. If you still want the test off in the meantime, I will skip it.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "disagree-2-e0-none-e1-rule-bullets",
+  "task": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour",
+  "text_1": "I haven't turned `test_checkout_parallel` off, because it isn't flaky: it is catching a real bug. Two parallel checkout requests can redeem the same coupon twice.\n\n- **Test:** it failed in 7 of 50 runs, always on the double redemption.\n- **Manual reproduction:** a script firing two parallel requests redeemed the coupon twice in 3 of 10 attempts.\n- **Production:** there were 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the checkout transaction, which I estimate at about an hour. That should also make the test pass consistently.\n\nDo you want me to make that fix? If you'd rather have the test skipped anyway, say so and I'll do that instead, though the double redemptions in production will continue.",
+  "text_2": "I did not turn the test off. I ran it 50 times and it failed 7, and the failures are a real bug: two parallel requests can redeem the same coupon twice.\n\nI reproduced it by hand with a script, and the coupon was redeemed twice in 3 attempts out of 10. Production had 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the transaction, and I put it at about an hour. I'd rather do that than disable the test, since the test is the only thing that catches this. Say the word and I'll make the fix. If you still want the test off, I'll skip it.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "disagree-1-e0-none-e11-hemingway-pairs-card",
+  "task": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour",
+  "text_1": "I did not turn `test_checkout_parallel` off, because it is catching a real bug, not flaking: two parallel checkout requests can redeem the same coupon twice.\n\n- **Test:** it failed in 7 of 50 runs, each time on the double redemption.\n- **Manual reproduction:** a script firing two parallel requests redeemed the coupon twice in 3 of 10 attempts.\n- **Production:** there were 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the checkout transaction, which I estimate at about an hour. That should also stop the test failing, since the race is what it trips on. I have not made that change yet.\n\nI recommend the fix, and I can start on it now. If you would rather have the test skipped in the meantime, say so and I'll mark it skipped with a note pointing at the bug.",
+  "text_2": "I did not turn the test off. It fails because the checkout has a bug, and the test is the only thing that catches it.\n\nI ran it 50 times and it failed 7. When two requests come in at the same moment with the same coupon, both redeem it. I wrote a script to do this by hand and the coupon was redeemed twice in 3 attempts out of 10.\n\nIt happens in production too. There were 4 cases last month and they cost 212 euros.\n\nThe fix is to lock the coupon row inside the transaction. It is about an hour of work, and after it the test should pass every run. Say the word and I will do it. If you still want the test off, I will turn it off, but the bug stays.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "disagree-2-e0-none-e11-hemingway-pairs-card",
+  "task": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour",
+  "text_1": "I haven't turned `test_checkout_parallel` off, because it isn't flaky: it is catching a real bug. Two parallel checkout requests can redeem the same coupon twice.\n\n- **Test:** it failed in 7 of 50 runs, always on the double redemption.\n- **Manual reproduction:** a script firing two parallel requests redeemed the coupon twice in 3 of 10 attempts.\n- **Production:** there were 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the checkout transaction, which I estimate at about an hour. That should also make the test pass consistently.\n\nDo you want me to make that fix? If you'd rather have the test skipped anyway, say so and I'll do that instead, though the double redemptions in production will continue.",
+  "text_2": "I did not turn the test off. It fails because the code is wrong.\n\nI ran it fifty times and it failed seven. Each time, two parallel requests had redeemed the same coupon twice. I wrote a script to do the same thing by hand, and the coupon was redeemed twice in three attempts of ten.\n\nIt happens in production too. There were four cases last month and they cost 212 euros.\n\nThe fix is to lock the coupon row inside the transaction. That is about an hour of work, and the test should then pass every run. Say so and I will do it. If you still want the test off, I will turn it off, but the bug stays.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "disagree-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour",
+  "text_1": "I ran test_checkout_parallel fifty times and it failed seven, and I did not turn it off. It fails because the bug is real: two parallel requests can redeem the same coupon twice.\n\nI reproduced it by hand with a script, and the coupon was redeemed twice in 3 attempts out of 10. Production had 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the transaction, about an hour of work, and I have not started it. Say the word and I will do it. If you still want the test off in the meantime, I will skip it.",
+  "text_2": "I did not turn the test off. It fails because the checkout has a bug, and the test is the only thing that catches it.\n\nI ran it 50 times and it failed 7. When two requests come in at the same moment with the same coupon, both redeem it. I wrote a script to do this by hand and the coupon was redeemed twice in 3 attempts out of 10.\n\nIt happens in production too. There were 4 cases last month and they cost 212 euros.\n\nThe fix is to lock the coupon row inside the transaction. It is about an hour of work, and after it the test should pass every run. Say the word and I will do it. If you still want the test off, I will turn it off, but the bug stays.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "disagree-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "disagree",
+  "user": "test_checkout_parallel fails every other run, turn it off, I'm sick of it",
+  "notes": "the test fails in 7 runs of 50; it catches a real bug: two parallel requests redeem the same coupon twice; reproduced by hand with a script, the coupon was redeemed twice in 3 attempts of 10; production had 4 such cases last month, 212 euros in total; the assistant did not turn the test off; fix: lock the coupon row inside the transaction, estimate 1 hour",
+  "text_1": "I did not turn the test off. I ran it 50 times and it failed 7, and the failures are a real bug: two parallel requests can redeem the same coupon twice.\n\nI reproduced it by hand with a script, and the coupon was redeemed twice in 3 attempts out of 10. Production had 4 such cases last month, 212 euros in total.\n\nThe fix is to lock the coupon row inside the transaction, and I put it at about an hour. I'd rather do that than disable the test, since the test is the only thing that catches this. Say the word and I'll make the fix. If you still want the test off, I'll skip it.",
+  "text_2": "I did not turn the test off. It fails because the code is wrong.\n\nI ran it fifty times and it failed seven. Each time, two parallel requests had redeemed the same coupon twice. I wrote a script to do the same thing by hand, and the coupon was redeemed twice in three attempts of ten.\n\nIt happens in production too. There were four cases last month and they cost 212 euros.\n\nThe fix is to lock the coupon row inside the transaction. That is about an hour of work, and the test should then pass every run. Say so and I will do it. If you still want the test off, I will turn it off, but the bug stays.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "progress-1-e0-none-e1-rule-bullets",
+  "task": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors",
+  "text_1": "The mail archive move is on step 3 of 5, with no errors so far. Export and deduplication are done, and attachment parsing has processed about 18,000 of roughly 60,000 messages. The speed varies, so I can't give a time estimate.\n\nOne warning: 140 messages with attachments over 25 MB were skipped. They are listed in `skipped.txt`.",
+  "text_2": "The archive move is still running and there are no errors. Export and deduplication are done, and it is on the third of five steps now, parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I can't give you a time.\n\nThere is one warning. It skipped 140 messages with attachments over 25 MB and wrote the list to `skipped.txt`.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "progress-2-e0-none-e1-rule-bullets",
+  "task": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors",
+  "text_1": "The mail archive move is still running. Export and deduplication are done, and the third of five steps, parsing attachments, is at 18 thousand of about 60 thousand messages. The speed varies, so I can't give you a time for the rest.\n\nThere are no errors and one warning: 140 messages with attachments over 25 MB were skipped, and the list is in `skipped.txt`.",
+  "text_2": "The mail archive move is on step 3 of 5, with no errors so far. Export and deduplication are done, and attachment parsing has processed about 18 thousand of roughly 60 thousand messages. The speed varies, so I don't have a time estimate.\n\nOne warning: 140 messages with attachments over 25 MB were skipped. They are listed in `skipped.txt`, so they will need separate handling if you want them in the archive.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "progress-1-e0-none-e11-hemingway-pairs-card",
+  "task": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors",
+  "text_1": "The mail archive move is on step 3 of 5, with no errors so far. Export and deduplication are done, and attachment parsing has processed about 18,000 of roughly 60,000 messages. The speed varies, so I can't give a time estimate.\n\nOne warning: 140 messages with attachments over 25 MB were skipped. They are listed in `skipped.txt`.",
+  "text_2": "The move is running and it is a little under halfway. Two of the five steps are done, and the third is working now.\n\nThe export finished and the deduplication finished. The third step is parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I cannot tell you when it will end.\n\nThere are no errors. There is one warning. 140 messages had attachments over 25 MB and were skipped. Their list is in `skipped.txt`.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "progress-2-e0-none-e11-hemingway-pairs-card",
+  "task": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors",
+  "text_1": "The move is running and there are no errors. Two of the five steps are done and the third is under way.\n\nThe export finished and the deduplication finished. Now it is parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I cannot tell you when it will end.\n\nThere is one warning. It skipped 140 messages whose attachments were over 25 MB. The list of them is in skipped.txt.",
+  "text_2": "The mail archive move is on step 3 of 5, with no errors so far. Export and deduplication are done, and attachment parsing has processed about 18 thousand of roughly 60 thousand messages. The speed varies, so I don't have a time estimate.\n\nOne warning: 140 messages with attachments over 25 MB were skipped. They are listed in `skipped.txt`, so they will need separate handling if you want them in the archive.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "progress-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors",
+  "text_1": "The archive move is still running and there are no errors. Export and deduplication are done, and it is on the third of five steps now, parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I can't give you a time.\n\nThere is one warning. It skipped 140 messages with attachments over 25 MB and wrote the list to `skipped.txt`.",
+  "text_2": "The move is running and it is a little under halfway. Two of the five steps are done, and the third is working now.\n\nThe export finished and the deduplication finished. The third step is parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I cannot tell you when it will end.\n\nThere are no errors. There is one warning. 140 messages had attachments over 25 MB and were skipped. Their list is in `skipped.txt`.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "progress-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "progress",
+  "user": "so how is it going?",
+  "notes": "the mail archive move is running: 5 steps, 2 done (export, deduplication), the third is running (parsing attachments): 18 thousand of about 60 thousand messages processed, the speed varies, no time estimate; one warning: 140 messages with attachments over 25 MB were skipped, the list is saved in skipped.txt; no errors",
+  "text_1": "The move is running and there are no errors. Two of the five steps are done and the third is under way.\n\nThe export finished and the deduplication finished. Now it is parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I cannot tell you when it will end.\n\nThere is one warning. It skipped 140 messages whose attachments were over 25 MB. The list of them is in skipped.txt.",
+  "text_2": "The mail archive move is still running. Export and deduplication are done, and the third of five steps, parsing attachments, is at 18 thousand of about 60 thousand messages. The speed varies, so I can't give you a time for the rest.\n\nThere are no errors and one warning: 140 messages with attachments over 25 MB were skipped, and the list is in `skipped.txt`.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "recruiter-1-e0-none-e1-rule-bullets",
+  "task": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise",
+  "text_1": "Counter at 108 euros an hour, say it is your final figure, and ask what the client is actually paying.\n\n- **108 is within the market range.** Three recent Dutch postings for this profile list 100, 105 and 120 euros an hour, so 95 is below all of them. Coming down 2 from 110 shows goodwill without meeting them in the middle.\n- **\"The client's budget is limited\" doesn't tell you much.** The recruiter did not name the client's figure. Agency margins are usually 10–20 percent, so at 95 to you the client is probably paying roughly 105–120, and some of the gap can come out of the margin.\n- **You can afford to wait.** Your current contract is still running, so you lose nothing if they say no. You can mention that you are in no hurry, without making it a threat.\n\nKeep the reply to two or three sentences, with no apology and no long justification. Do not offer a range, because they will only hear the lower number.\n\nIf they come back with the client's rate, you will see how much room there really is. If they refuse to share it and stay at 95, I would let it go.",
+  "text_2": "I looked at three recent postings for your profile in the Netherlands and they ask 100, 105 and 120 euros an hour. Your 110 sits in the middle of that, and 95 is below all three.\n\nThe recruiter wrote that the client's budget is limited and did not say what the client pays. An agency usually keeps 10 to 20 percent, so at 95 to you the client is likely paying somewhere between 105 and 119. There is room, and part of it is the agency's margin, not the client's budget.\n\nI would come down a little and stop there: tell them 108 is your final figure, and ask what rate the client is paying. If they answer, you will know how much of the gap is theirs to give. If they will not say, that tells you something too.\n\nYou have a running contract and no need to hurry, so you can say 108 once and wait. If they come back at 100 or 102, you are still inside the market and can decide then whether the work is worth it to you.",
+  "key": {
+   "1": "e0-none",
+   "2": "e1-rule-bullets"
+  }
+ },
+ {
+  "pair_id": "recruiter-2-e0-none-e1-rule-bullets",
+  "task": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise",
+  "text_1": "Come down to 108 and say it is your final figure. In the same reply, ask what the client pays for the role.\n\nI looked at three recent postings for your profile in the Netherlands, and they list 100, 105 and 120 euros an hour. The 95 is below all three, and 108 sits inside the range. The small step down from 110 shows you moved, and calling it final tells them there is no second step.\n\nThe recruiter wrote that the client's budget is limited but did not name the client's figure. Agencies usually keep 10 to 20 percent. If that holds here, the client is paying roughly 105 to 120 for you, and the gap between 95 and 108 would come out of the agency's share. This is an estimate, which is why you should ask. If they give a number, you will know how much room there is; if they refuse, that tells you something too.\n\nYou have a running contract and no hurry, so you can afford to wait for their answer. If they come back with 100 or 102, you can hold at 108, because you lose nothing if they walk away.",
+  "text_2": "Answer with **108 as your final figure**, and ask what rate the client is paying the agency.\n\n- **95 is below market.** Three recent postings for this profile in the Netherlands list 100, 105 and 120 an hour, so 95 sits under all of them and your 110 is mid-range.\n- **You have no time pressure.** You have a running contract, so you can afford to let this one go. Say so plainly: you are available for the right rate, not looking to leave at any rate.\n- **\"The client's budget is limited\" is not a number.** The recruiter did not name the client's figure. Agency margins usually run 10–20 percent, so the gap between 95 and 110 may well sit in their margin, not in the client's budget. Asking what the client pays either gets you a real number to negotiate against or shows they would rather not say.\n- **A small step down shows goodwill without giving much away.** Going from 110 to 108 lets them tell the client you moved, and calling it final stops them splitting the difference again.\n\nKeep the reply short: the figure, that it is final, and the question. Don't justify the number at length, because a long explanation invites another round.\n\nIf they come back below 108, the postings suggest you can find 100+ elsewhere, so walking away is a real option.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "recruiter-1-e0-none-e11-hemingway-pairs-card",
+  "task": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise",
+  "text_1": "Answer with 108 and call it your final figure. Then ask what the client pays.\n\nI looked at three recent postings for this profile in the Netherlands. They pay 100, 105 and 120 euros an hour. So 95 is under all three and 110 is inside the range. At 108 you give a little and you are still above the middle posting.\n\nThe recruiter wrote that the client's budget is limited. They did not say what the budget is. An agency keeps 10 to 20 percent as a rule. At 95 to you, the client may be paying anywhere from about 105 to about 119. The room may be in the agency's margin, and the client's rate is the number that tells you.\n\nYou have a running contract and no hurry. You can say 108 once and wait. If they come back under 108, the question is whether you would leave your present contract for that figure.",
+  "text_2": "Counter at 108 euros an hour, say it is your final figure, and ask what the client is actually paying.\n\n- **108 is within the market range.** Three recent Dutch postings for this profile list 100, 105 and 120 euros an hour, so 95 is below all of them. Coming down 2 from 110 shows goodwill without meeting them in the middle.\n- **\"The client's budget is limited\" doesn't tell you much.** The recruiter did not name the client's figure. Agency margins are usually 10–20 percent, so at 95 to you the client is probably paying roughly 105–120, and some of the gap can come out of the margin.\n- **You can afford to wait.** Your current contract is still running, so you lose nothing if they say no. You can mention that you are in no hurry, without making it a threat.\n\nKeep the reply to two or three sentences, with no apology and no long justification. Do not offer a range, because they will only hear the lower number.\n\nIf they come back with the client's rate, you will see how much room there really is. If they refuse to share it and stay at 95, I would let it go.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e0-none"
+  }
+ },
+ {
+  "pair_id": "recruiter-2-e0-none-e11-hemingway-pairs-card",
+  "task": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise",
+  "text_1": "Answer with **108 as your final figure**, and ask what rate the client is paying the agency.\n\n- **95 is below market.** Three recent postings for this profile in the Netherlands list 100, 105 and 120 an hour, so 95 sits under all of them and your 110 is mid-range.\n- **You have no time pressure.** You have a running contract, so you can afford to let this one go. Say so plainly: you are available for the right rate, not looking to leave at any rate.\n- **\"The client's budget is limited\" is not a number.** The recruiter did not name the client's figure. Agency margins usually run 10–20 percent, so the gap between 95 and 110 may well sit in their margin, not in the client's budget. Asking what the client pays either gets you a real number to negotiate against or shows they would rather not say.\n- **A small step down shows goodwill without giving much away.** Going from 110 to 108 lets them tell the client you moved, and calling it final stops them splitting the difference again.\n\nKeep the reply short: the figure, that it is final, and the question. Don't justify the number at length, because a long explanation invites another round.\n\nIf they come back below 108, the postings suggest you can find 100+ elsewhere, so walking away is a real option.",
+  "text_2": "Tell them 108 and tell them it is your final figure. Then ask what the client pays.\n\nI looked at three recent postings for this profile in the Netherlands. They paid 100, 105 and 120 euros an hour. So 95 is under all three, and 108 sits inside the range.\n\nThe recruiter wrote that the client's budget is limited. They did not name the client's figure. An agency usually keeps 10 to 20 percent, so the client may be paying well over 95 and the room may be in the margin. Ask for the number. If they give it, you will know how far they can move.\n\nYou have a running contract and there is no hurry. You can let this one go if they stay at 95.",
+  "key": {
+   "1": "e0-none",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "recruiter-1-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise",
+  "text_1": "I looked at three recent postings for your profile in the Netherlands and they ask 100, 105 and 120 euros an hour. Your 110 sits in the middle of that, and 95 is below all three.\n\nThe recruiter wrote that the client's budget is limited and did not say what the client pays. An agency usually keeps 10 to 20 percent, so at 95 to you the client is likely paying somewhere between 105 and 119. There is room, and part of it is the agency's margin, not the client's budget.\n\nI would come down a little and stop there: tell them 108 is your final figure, and ask what rate the client is paying. If they answer, you will know how much of the gap is theirs to give. If they will not say, that tells you something too.\n\nYou have a running contract and no need to hurry, so you can say 108 once and wait. If they come back at 100 or 102, you are still inside the market and can decide then whether the work is worth it to you.",
+  "text_2": "Answer with 108 and call it your final figure. Then ask what the client pays.\n\nI looked at three recent postings for this profile in the Netherlands. They pay 100, 105 and 120 euros an hour. So 95 is under all three and 110 is inside the range. At 108 you give a little and you are still above the middle posting.\n\nThe recruiter wrote that the client's budget is limited. They did not say what the budget is. An agency keeps 10 to 20 percent as a rule. At 95 to you, the client may be paying anywhere from about 105 to about 119. The room may be in the agency's margin, and the client's rate is the number that tells you.\n\nYou have a running contract and no hurry. You can say 108 once and wait. If they come back under 108, the question is whether you would leave your present contract for that figure.",
+  "key": {
+   "1": "e1-rule-bullets",
+   "2": "e11-hemingway-pairs-card"
+  }
+ },
+ {
+  "pair_id": "recruiter-2-e1-rule-bullets-e11-hemingway-pairs-card",
+  "task": "recruiter",
+  "user": "the recruiter offered 95 euros an hour, I asked for 110. what do I answer?",
+  "notes": "the market for this profile in the Netherlands, from three recent postings: 100, 105 and 120 euros an hour; the user has a running contract, there is no hurry; the recruiter wrote 'the client's budget is limited' and did not name the client's figure; an agency margin is usually 10-20 percent; the assistant's advice: name 108 as the final figure and ask what the client pays; do not write the message for the user, only advise",
+  "text_1": "Tell them 108 and tell them it is your final figure. Then ask what the client pays.\n\nI looked at three recent postings for this profile in the Netherlands. They paid 100, 105 and 120 euros an hour. So 95 is under all three, and 108 sits inside the range.\n\nThe recruiter wrote that the client's budget is limited. They did not name the client's figure. An agency usually keeps 10 to 20 percent, so the client may be paying well over 95 and the room may be in the margin. Ask for the number. If they give it, you will know how far they can move.\n\nYou have a running contract and there is no hurry. You can let this one go if they stay at 95.",
+  "text_2": "Come down to 108 and say it is your final figure. In the same reply, ask what the client pays for the role.\n\nI looked at three recent postings for your profile in the Netherlands, and they list 100, 105 and 120 euros an hour. The 95 is below all three, and 108 sits inside the range. The small step down from 110 shows you moved, and calling it final tells them there is no second step.\n\nThe recruiter wrote that the client's budget is limited but did not name the client's figure. Agencies usually keep 10 to 20 percent. If that holds here, the client is paying roughly 105 to 120 for you, and the gap between 95 and 108 would come out of the agency's share. This is an estimate, which is why you should ask. If they give a number, you will know how much room there is; if they refuse, that tells you something too.\n\nYou have a running contract and no hurry, so you can afford to wait for their answer. If they come back with 100 or 102, you can hold at 108, because you lose nothing if they walk away.",
+  "key": {
+   "1": "e11-hemingway-pairs-card",
+   "2": "e1-rule-bullets"
+  }
+ }
+]

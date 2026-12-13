@@ -1,0 +1,7 @@
+An operation is idempotent when doing it twice gives the same result as doing it once. Setting a light to off is idempotent. Flipping the switch is not.
+
+Your webhook handler needs it because your payment provider retries. If it gets no answer within 10 seconds it sends the same webhook again, up to 5 times. Your handler creates a new payment record each time, so one payment can become several records.
+
+It has happened already. The November logs show 23 duplicates.
+
+The fix is to store the event id of every webhook you handle and skip any event whose id is already stored. Put a unique index on that column in the database. Then two retries that arrive at the same moment cannot both get through, because the database refuses the second one.

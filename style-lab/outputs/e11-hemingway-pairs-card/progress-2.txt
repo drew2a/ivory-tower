@@ -1,0 +1,5 @@
+The move is running and there are no errors. Two of the five steps are done and the third is under way.
+
+The export finished and the deduplication finished. Now it is parsing attachments. It has gone through 18 thousand of about 60 thousand messages. The speed goes up and down, so I cannot tell you when it will end.
+
+There is one warning. It skipped 140 messages whose attachments were over 25 MB. The list of them is in skipped.txt.
